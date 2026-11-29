@@ -1,0 +1,9 @@
+#Ignore excutable files
+*.exe
+
+#Pdf files
+*.pdf 
+
+#Temporary Code Runner files
+tempCodeRunnerFile.cpp
+
